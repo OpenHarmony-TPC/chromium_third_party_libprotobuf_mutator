@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "libprotobuf-mutator",
+        "License": "Apache-2.0",
+        "License File": "LICENSE",
+        "Version Number": "7bf98f78a30b067e22420ff699348f084f802e12",
+        "Owner": "huamengzheng@huawei.com",
+        "Upstream URL": "https://chromium.googlesource.com/external/github.com/google/libprotobuf-mutator.git@7bf98f78a30b067e22420ff699348f084f802e12",
+        "Description": "第三方软件libprotobuf-mutator，protobuf随机变异库"
+    }
+]
